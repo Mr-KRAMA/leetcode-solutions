@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1795943467877,
+  "updatedAt": 1795943646792,
   "devices": {
     "19167371-dff0-442a-8df3-22449d0543b2": {
-      "lastSeen": 1795943467456
+      "lastSeen": 1795943646379
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "9": {
       "attempts": 1,
@@ -42,7 +42,7 @@
         "Math"
       ],
       "title": "Palindrome Number",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "12": {
       "attempts": 3,
@@ -62,7 +62,7 @@
         "String"
       ],
       "title": "Integer to Roman",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "49": {
       "attempts": 1,
@@ -83,7 +83,7 @@
         "Sorting"
       ],
       "title": "Group Anagrams",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "50": {
       "attempts": 1,
@@ -102,7 +102,27 @@
         "Recursion"
       ],
       "title": "Pow(x, n)",
-      "at": 1795943467456
+      "at": 1795943646379
+    },
+    "53": {
+      "attempts": 1,
+      "bestMemory": "76.8 MB (Beats 63%)",
+      "bestRuntime": "1 ms (Beats 100%)",
+      "date": "2026-11-29",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-11-29",
+      "folderName": "0053-Maximum-Subarray",
+      "language": "Java",
+      "number": 53,
+      "slug": "maximum-subarray",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "title": "Maximum Subarray",
+      "at": 1795943646379
     },
     "58": {
       "attempts": 3,
@@ -120,7 +140,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "66": {
       "attempts": 1,
@@ -139,7 +159,7 @@
         "Math"
       ],
       "title": "Plus One",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "110": {
       "attempts": 2,
@@ -159,7 +179,7 @@
         "Binary Tree"
       ],
       "title": "Balanced Binary Tree",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "121": {
       "attempts": 3,
@@ -178,7 +198,7 @@
         "Dynamic Programming"
       ],
       "title": "Best Time to Buy and Sell Stock",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "122": {
       "attempts": 2,
@@ -198,7 +218,7 @@
         "Greedy"
       ],
       "title": "Best Time to Buy and Sell Stock II",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "125": {
       "attempts": 3,
@@ -217,7 +237,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "136": {
       "attempts": 2,
@@ -236,7 +256,7 @@
         "Bit Manipulation"
       ],
       "title": "Single Number",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "175": {
       "attempts": 1,
@@ -254,7 +274,7 @@
         "Database"
       ],
       "title": "Combine Two Tables",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "181": {
       "attempts": 1,
@@ -272,7 +292,7 @@
         "Database"
       ],
       "title": "Employees Earning More Than Their Managers",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "182": {
       "attempts": 1,
@@ -290,7 +310,7 @@
         "Database"
       ],
       "title": "Duplicate Emails",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "217": {
       "attempts": 3,
@@ -310,7 +330,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "242": {
       "attempts": 3,
@@ -330,7 +350,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1795943467456
+      "at": 1795943646379
     },
     "704": {
       "attempts": 2,
@@ -349,7 +369,7 @@
         "Binary Search"
       ],
       "title": "Binary Search",
-      "at": 1795943467456
+      "at": 1795943646379
     }
   },
   "achievements": {
@@ -370,7 +390,7 @@
   ],
   "bests": {
     "longestStreak": 3,
-    "pushes": 23
+    "pushes": 24
   },
   "identity": {
     "installId": "2f897ead-8377-4cb6-8ade-bffff01104f8",
