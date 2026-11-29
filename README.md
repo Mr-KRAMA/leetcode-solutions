@@ -38,7 +38,7 @@
 | 58 | [Length of Last Word](problems/0058-Length-of-Last-Word) | 🟩 Easy | `Java` | 2026-11-27 |
 | 66 | [Plus One](problems/0066-Plus-One) | 🟩 Easy | `Java` | 2026-11-27 |
 | 110 | [Balanced Binary Tree](problems/0110-Balanced-Binary-Tree) | 🟩 Easy | `Java` | 2026-11-26 |
-| 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-11-26 |
+| 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-11-29 |
 | 122 | [Best Time to Buy and Sell Stock II](problems/0122-Best-Time-to-Buy-and-Sell-Stock-II) | 🟧 Medium | `Java` | 2026-11-26 |
 | 125 | [Valid Palindrome](problems/0125-Valid-Palindrome) | 🟩 Easy | `Java` | 2026-11-27 |
 | 136 | [Single Number](problems/0136-Single-Number) | 🟩 Easy | `Java` | 2026-11-27 |
