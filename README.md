@@ -49,7 +49,7 @@
 | 242 | [Valid Anagram](problems/0242-Valid-Anagram) | 🟩 Easy | `Java` | 2026-11-29 |
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-11-29 |
 | 643 | [Maximum Average Subarray I](problems/0643-Maximum-Average-Subarray-I) | 🟩 Easy | `Java` | 2026-11-29 |
-| 704 | [Binary Search](problems/0704-Binary-Search) | 🟩 Easy | `Java` | 2026-11-26 |
+| 704 | [Binary Search](problems/0704-Binary-Search) | 🟩 Easy | `Java` | 2026-11-29 |
 
 ---
 
