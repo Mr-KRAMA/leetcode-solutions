@@ -46,7 +46,7 @@
 | 181 | [Employees Earning More Than Their Managers](problems/0181-Employees-Earning-More-Than-Their-Managers) | 🟩 Easy | `Oracle SQL` | 2026-11-27 |
 | 182 | [Duplicate Emails](problems/0182-Duplicate-Emails) | 🟩 Easy | `Oracle SQL` | 2026-11-27 |
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Java` | 2026-11-29 |
-| 242 | [Valid Anagram](problems/0242-Valid-Anagram) | 🟩 Easy | `Java` | 2026-11-26 |
+| 242 | [Valid Anagram](problems/0242-Valid-Anagram) | 🟩 Easy | `Java` | 2026-11-29 |
 | 704 | [Binary Search](problems/0704-Binary-Search) | 🟩 Easy | `Java` | 2026-11-26 |
 
 ---
