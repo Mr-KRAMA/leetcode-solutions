@@ -37,7 +37,7 @@
 | 49 | [Group Anagrams](problems/0049-Group-Anagrams) | 🟧 Medium | `Java` | 2026-11-26 |
 | 50 | [Pow(x, n)](problems/0050-Powx-n) | 🟧 Medium | `Java` | 2026-11-29 |
 | 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-11-29 |
-| 58 | [Length of Last Word](problems/0058-Length-of-Last-Word) | 🟩 Easy | `Java` | 2026-11-27 |
+| 58 | [Length of Last Word](problems/0058-Length-of-Last-Word) | 🟩 Easy | `Java` | 2026-11-29 |
 | 66 | [Plus One](problems/0066-Plus-One) | 🟩 Easy | `Java` | 2026-11-27 |
 | 110 | [Balanced Binary Tree](problems/0110-Balanced-Binary-Tree) | 🟩 Easy | `Java` | 2026-11-26 |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Java` | 2026-11-29 |
