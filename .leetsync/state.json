@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796443075691,
+  "updatedAt": 1796443088733,
   "devices": {
     "19167371-dff0-442a-8df3-22449d0543b2": {
-      "lastSeen": 1796443075123
+      "lastSeen": 1796443088376
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "9": {
       "attempts": 1,
@@ -42,7 +42,7 @@
         "Math"
       ],
       "title": "Palindrome Number",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "12": {
       "attempts": 3,
@@ -62,7 +62,7 @@
         "String"
       ],
       "title": "Integer to Roman",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "14": {
       "attempts": 5,
@@ -82,7 +82,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "20": {
       "attempts": 1,
@@ -102,7 +102,26 @@
         "Bracket Sequences"
       ],
       "title": "Valid Parentheses",
-      "at": 1796443075123
+      "at": 1796443088376
+    },
+    "27": {
+      "attempts": 1,
+      "bestMemory": "42.8 MB (Beats 80%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-05",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-05",
+      "folderName": "0027-Remove-Element",
+      "language": "Java",
+      "number": 27,
+      "slug": "remove-element",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Element",
+      "at": 1796443088376
     },
     "35": {
       "attempts": 1,
@@ -121,7 +140,7 @@
         "Binary Search"
       ],
       "title": "Search Insert Position",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "49": {
       "attempts": 1,
@@ -142,7 +161,7 @@
         "Sorting"
       ],
       "title": "Group Anagrams",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "50": {
       "attempts": 1,
@@ -161,7 +180,7 @@
         "Recursion"
       ],
       "title": "Pow(x, n)",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "53": {
       "attempts": 1,
@@ -181,7 +200,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "58": {
       "attempts": 4,
@@ -199,7 +218,7 @@
         "String"
       ],
       "title": "Length of Last Word",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "66": {
       "attempts": 1,
@@ -218,7 +237,7 @@
         "Math"
       ],
       "title": "Plus One",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "88": {
       "attempts": 1,
@@ -238,7 +257,7 @@
         "Sorting"
       ],
       "title": "Merge Sorted Array",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "110": {
       "attempts": 2,
@@ -258,7 +277,7 @@
         "Binary Tree"
       ],
       "title": "Balanced Binary Tree",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "121": {
       "attempts": 4,
@@ -277,7 +296,7 @@
         "Dynamic Programming"
       ],
       "title": "Best Time to Buy and Sell Stock",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "122": {
       "attempts": 2,
@@ -297,7 +316,7 @@
         "Greedy"
       ],
       "title": "Best Time to Buy and Sell Stock II",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "125": {
       "attempts": 3,
@@ -316,7 +335,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "136": {
       "attempts": 2,
@@ -335,7 +354,7 @@
         "Bit Manipulation"
       ],
       "title": "Single Number",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "175": {
       "attempts": 1,
@@ -353,7 +372,7 @@
         "Database"
       ],
       "title": "Combine Two Tables",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "181": {
       "attempts": 1,
@@ -371,7 +390,7 @@
         "Database"
       ],
       "title": "Employees Earning More Than Their Managers",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "182": {
       "attempts": 1,
@@ -389,7 +408,7 @@
         "Database"
       ],
       "title": "Duplicate Emails",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "217": {
       "attempts": 4,
@@ -409,7 +428,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "242": {
       "attempts": 5,
@@ -429,7 +448,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "283": {
       "attempts": 1,
@@ -448,7 +467,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "643": {
       "attempts": 1,
@@ -467,7 +486,7 @@
         "Sliding Window"
       ],
       "title": "Maximum Average Subarray I",
-      "at": 1796443075123
+      "at": 1796443088376
     },
     "704": {
       "attempts": 3,
@@ -486,7 +505,7 @@
         "Binary Search"
       ],
       "title": "Binary Search",
-      "at": 1796443075123
+      "at": 1796443088376
     }
   },
   "achievements": {
@@ -505,11 +524,12 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-29",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-05"
   ],
   "bests": {
     "longestStreak": 3,
-    "pushes": 36
+    "pushes": 37
   },
   "identity": {
     "installId": "2f897ead-8377-4cb6-8ade-bffff01104f8",
