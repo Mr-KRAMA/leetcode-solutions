@@ -32,7 +32,7 @@
 | 1 | [Two Sum](problems/0001-Two-Sum) | 🟩 Easy | `Java` | 2026-11-25 |
 | 9 | [Palindrome Number](problems/0009-Palindrome-Number) | 🟩 Easy | `Java` | 2026-11-26 |
 | 12 | [Integer to Roman](problems/0012-Integer-to-Roman) | 🟧 Medium | `Java` | 2026-11-27 |
-| 14 | [Longest Common Prefix](problems/0014-Longest-Common-Prefix) | 🟩 Easy | `Java` | 2026-12-02 |
+| 14 | [Longest Common Prefix](problems/0014-Longest-Common-Prefix) | 🟩 Easy | `Java` | 2026-12-15 |
 | 20 | [Valid Parentheses](problems/0020-Valid-Parentheses) | 🟩 Easy | `Java` | 2026-11-29 |
 | 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Java` | 2026-12-05 |
 | 35 | [Search Insert Position](problems/0035-Search-Insert-Position) | 🟩 Easy | `Java` | 2026-11-29 |
