@@ -35,7 +35,7 @@
 | 14 | [Longest Common Prefix](problems/0014-Longest-Common-Prefix) | 🟩 Easy | `Java` | 2026-12-15 |
 | 20 | [Valid Parentheses](problems/0020-Valid-Parentheses) | 🟩 Easy | `Java` | 2026-11-29 |
 | 26 | [Remove Duplicates from Sorted Array](problems/0026-Remove-Duplicates-from-Sorted-Array) | 🟩 Easy | `Java` | 2026-12-15 |
-| 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Java` | 2026-12-05 |
+| 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Java` | 2026-12-15 |
 | 35 | [Search Insert Position](problems/0035-Search-Insert-Position) | 🟩 Easy | `Java` | 2026-11-29 |
 | 49 | [Group Anagrams](problems/0049-Group-Anagrams) | 🟧 Medium | `Java` | 2026-11-26 |
 | 50 | [Pow(x, n)](problems/0050-Powx-n) | 🟧 Medium | `Java` | 2026-11-29 |
